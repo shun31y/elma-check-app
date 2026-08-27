@@ -1,0 +1,13 @@
+[project]
+name = "elma-check-app"
+version = "0.1.0"
+description = "Read-only qualitative viewer for ELMA v4 and FlowMDM predictions"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "flask>=3.1,<4",
+  "numpy>=2.0,<3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0,<9"]
